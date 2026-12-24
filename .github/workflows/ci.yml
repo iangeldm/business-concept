@@ -93,6 +93,6 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - run: pnpm exec prisma migrate deploy
+      - run: pnpm exec prisma db push
 
       - run: pnpm build

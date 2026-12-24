@@ -81,7 +81,7 @@ pnpm dev
 
 ```text
 app/                     routes: (marketing), (shop), (auth), (user), (admin)
-prisma/                  schema, migrations and seed
+prisma/                  schema and seed
 src/
 ├── components/          ui and shared pieces
 ├── config/site.ts       identity, SEO and contact (SITE)
