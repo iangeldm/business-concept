@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
-import { notFound } from "next/navigation"
 import { getAllProducts } from "@/actions"
 import {
   Card,
@@ -20,8 +19,7 @@ export const metadata: Metadata = {
 
 export default async function ShopProductsPage() {
   const products = await getAllProducts()
-  const lastProduct = products[products.length - 1]
-  if (!products) return notFound()
+  const lastProduct = products.at(-1)
 
   return (
     <section className="mx-auto mt-10 max-w-(--breakpoint-2xl) p-5 2xl:p-0">
@@ -41,15 +39,17 @@ export default async function ShopProductsPage() {
             </CardDescription>
           </section>
 
-          <section>
-            <Image
-              src={lastProduct.productImage[0].url}
-              alt={`producto ${lastProduct.name}`}
-              width={500}
-              height={500}
-              className="object-cover"
-            />
-          </section>
+          {lastProduct?.productImage[0] && (
+            <section>
+              <Image
+                src={lastProduct.productImage[0].url}
+                alt={`producto ${lastProduct.name}`}
+                width={500}
+                height={500}
+                className="object-cover"
+              />
+            </section>
+          )}
         </Card>
       </article>
 
