@@ -30,6 +30,20 @@ jobs:
       NEXTAUTH_SECRET: ci-placeholder
       RESEND_API_KEY: re_ci_placeholder
 
+    # The home page reads the products while it builds: it needs a database.
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci
+          POSTGRES_DB: ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-retries 10
+
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -53,6 +67,20 @@ jobs:
       NEXTAUTH_SECRET: ci-placeholder
       RESEND_API_KEY: re_ci_placeholder
 
+    # The home page reads the products while it builds: it needs a database.
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci
+          POSTGRES_DB: ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-retries 10
+
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -64,5 +92,7 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+
+      - run: pnpm exec prisma migrate deploy
 
       - run: pnpm build
