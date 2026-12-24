@@ -41,7 +41,7 @@ import {
   TableRow,
   buttonVariants
 } from "@/components"
-import { adminTableFeatures } from "@/lib/table-features"
+import { adminTableFeatures } from "@/libs/table-features"
 import type { UserType } from "@/types"
 import { ChevronLeft, ChevronRight, Settings2 } from "lucide-react"
 import { toast } from "sonner"

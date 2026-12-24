@@ -22,7 +22,7 @@ import {
 } from "@/components"
 import { titleFont } from "@/config"
 import { data } from "@/data"
-import { adminTableFeatures } from "@/lib/table-features"
+import { adminTableFeatures } from "@/libs/table-features"
 import type { ProductAllType } from "@/types"
 import { formatCurrency } from "@/utils"
 import {

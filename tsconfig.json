@@ -19,19 +19,6 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "@components/*": ["./src/components/*"],
-      "@actions/*": ["./src/actions/*"],
-      "@lib/*": ["./src/lib/*"],
-      "@config/*": ["./src/config/*"],
-      "@consts/*": ["./src/consts/*"],
-      "@data/*": ["./src/data/*"],
-      "@email/*": ["./src/email/*"],
-      "@providers/*": ["./src/providers/*"],
-      "@schema/*": ["./src/schema/*"],
-      "@store/*": ["./src/store/*"],
-      "@utils/*": ["./src/utils/*"],
-      "@types/*": ["./src/types/*"],
-      "@ui/*": ["./src/components/ui/*"],
       "@prisma/*": ["./generated/prisma/*"]
     },
     "target": "ES2017"

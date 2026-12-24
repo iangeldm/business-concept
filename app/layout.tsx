@@ -1,46 +1,35 @@
 import type { Metadata } from "next"
-import { inter } from "@/config"
+import { SITE, inter } from "@/config"
 import { Providers } from "@/providers"
+import "@/styles/globals.css"
 import { Toaster } from "sonner"
-import "../src/styles/globals.css"
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://business-concept.vercel.app"),
-  title: "Business Concept",
-  description:
-    "Bienvenido a Business Concept nuestra tienda en línea de productos tecnológicos y de oficina para tu empresa o negocio",
-  keywords:
-    "business concept, productos, tecnología, oficina, empresa, negocio",
+  metadataBase: new URL(SITE.seo.url),
+  title: SITE.info.name,
+  description: SITE.info.description,
+  keywords: [...SITE.seo.keywords],
   robots: "index, follow",
-  alternates: {
-    canonical: "https://business-concept.vercel.app",
-    languages: {
-      "es-CO": "/es-CO"
-    }
-  },
-  twitter: {
-    site: "@iangeldm",
-    creator: "@iangeldm"
-  },
+  alternates: { canonical: SITE.seo.url },
+  twitter: { site: SITE.seo.twitter, creator: SITE.seo.twitter },
   openGraph: {
-    title: "Business Concept",
-    description:
-      "Bienvenido a Business Concept nuestra tienda en línea de productos tecnológicos y de oficina para tu empresa o negocio",
-    url: "https://business-concept.vercel.app",
+    title: SITE.info.name,
+    description: SITE.info.description,
+    url: SITE.seo.url,
     type: "website",
-    siteName: "Business Concept",
+    siteName: SITE.info.name,
     images: [
       {
-        url: "./logo.png",
+        url: SITE.seo.image,
         width: 1200,
         height: 630,
-        alt: "Business Concept"
+        alt: SITE.info.name
       }
     ],
-    countryName: "Colombia",
-    locale: "es_CO",
-    emails: ["iangelmanuel02@gmail.com"],
-    phoneNumbers: ["+573164338233"]
+    countryName: SITE.seo.country,
+    locale: SITE.seo.locale,
+    emails: [SITE.contact.email],
+    phoneNumbers: [SITE.contact.phone]
   }
 }
 
@@ -51,7 +40,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="es"
+      lang={SITE.seo.lang}
       suppressHydrationWarning
     >
       <body

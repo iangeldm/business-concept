@@ -1,3 +1,8 @@
+import { titleFont } from "@/config"
+import type { EpaycoResponse } from "@/types"
+import { formatCurrency, formatDate } from "@/utils"
+import { CheckCircle, XCircleIcon } from "lucide-react"
+import process from "process"
 import {
   Body,
   Container,
@@ -10,12 +15,7 @@ import {
   Section,
   Tailwind,
   Text
-} from "@react-email/components"
-import { titleFont } from "@/config"
-import type { EpaycoResponse } from "@/types"
-import { formatCurrency, formatDate } from "@/utils"
-import { CheckCircle, XCircleIcon } from "lucide-react"
-import process from "process"
+} from "react-email"
 
 interface Props {
   dataPayco: EpaycoResponse

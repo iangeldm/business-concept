@@ -49,7 +49,7 @@ import {
   TableRow,
   buttonVariants
 } from "@/components"
-import { adminTableFeatures } from "@/lib/table-features"
+import { adminTableFeatures } from "@/libs/table-features"
 import type { ProductAllType } from "@/types"
 import { ChevronLeft, ChevronRight, Plus, Settings2 } from "lucide-react"
 import { toast } from "sonner"

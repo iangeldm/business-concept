@@ -2,7 +2,7 @@
 
 import * as SheetPrimitive from "@radix-ui/react-dialog"
 import * as React from "react"
-import { cn } from "@/lib"
+import { cn } from "@/libs"
 import { type VariantProps, cva } from "class-variance-authority"
 import { X } from "lucide-react"
 

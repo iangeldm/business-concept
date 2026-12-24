@@ -1,3 +1,4 @@
+import process from "process"
 import {
   Body,
   Container,
@@ -8,8 +9,7 @@ import {
   Preview,
   Section,
   Text
-} from "@react-email/components"
-import process from "process"
+} from "react-email"
 
 const { VERCEL_URL } = process.env
 

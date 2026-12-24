@@ -12,7 +12,7 @@ import {
   DropdownMenuTrigger,
   SendEmail
 } from "@/components"
-import { adminTableFeatures } from "@/lib/table-features"
+import { adminTableFeatures } from "@/libs/table-features"
 import type { UserType } from "@/types"
 import {
   ChevronDownIcon,

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { getProductBySlug } from "@/actions"
 import { ProductSlug } from "@/components"
+import { SITE } from "@/config"
 import type { ProductType } from "@/types"
 
 export async function generateMetadata({
@@ -19,7 +20,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${product?.name} - Business Concept`,
       description: `Información acerca de ${product?.name} en nuestra tienda de Business Concept.`,
-      url: `https://business-concept.vercel.app/shop/product/${slug}`,
+      url: `${SITE.seo.url}/shop/product/${slug}`,
       type: "article",
       siteName: `${product?.name} - Business Concept`,
       images: [

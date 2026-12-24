@@ -13,7 +13,7 @@ import {
   SendEmail
 } from "@/components"
 import { orderStatusLang } from "@/consts"
-import { adminTableFeatures } from "@/lib/table-features"
+import { adminTableFeatures } from "@/libs/table-features"
 import type { UserOrderByAdmin } from "@/types"
 import { checkOrderStatusCn, formatCurrency, formatDate } from "@/utils"
 import {

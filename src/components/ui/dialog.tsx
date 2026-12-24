@@ -3,7 +3,7 @@
 import * as DialogPrimitive from "@radix-ui/react-dialog"
 import * as React from "react"
 import { titleFont } from "@/config"
-import { cn } from "@/lib"
+import { cn } from "@/libs"
 import { X } from "lucide-react"
 
 const Dialog = DialogPrimitive.Root

@@ -1,5 +1,5 @@
 import * as React from "react"
-import { cn } from "@/lib"
+import { cn } from "@/libs"
 
 export type InputProps = React.InputHTMLAttributes<HTMLInputElement>
 

@@ -6,6 +6,16 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Unreleased]
 
+### Changed
+
+- Componentes y acciones en `src/features/`: `shop`, `admin`, `user`, `auth` y `contact`. Un solo alias, `@/*`, en lugar de quince.
+- Identidad, SEO y contacto en `src/config/site.ts` (`SITE`).
+- `prisma generate` corre al instalar: el CI fallaba porque faltaba el cliente. La semilla se declara en `prisma.config.ts`, donde la lee Prisma 7.
+- `react-email` sustituye a `@react-email/components`, sin soporte.
+- README con la estructura común de todos los proyectos: logo, insignias, enlaces, qué es, stack, instalación, documentación, apoyo, licencia y autor.
+- CI con las acciones fijadas por SHA; plantillas de issues y de PR.
+- Dependencias a su última versión exacta. TypeScript sigue en 6.0 porque `typescript-eslint` aún no admite la 7.
+
 ## [2.1.0] — 2026-11-09
 
 Actualización a Node.js 26 (LTS), dependencias exactas y tooling de calidad. La tienda no cambia de comportamiento.
