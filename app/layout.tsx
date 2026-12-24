@@ -19,8 +19,8 @@ export const metadata: Metadata = {
     }
   },
   twitter: {
-    site: "@iangelmanuel",
-    creator: "@iangelmanuel"
+    site: "@iangeldm",
+    creator: "@iangeldm"
   },
   openGraph: {
     title: "Business Concept",
