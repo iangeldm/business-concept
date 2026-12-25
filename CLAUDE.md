@@ -19,7 +19,7 @@ pnpm dlx prisma migrate dev --name <name>   # create/apply a migration
 pnpm dlx prisma generate                    # regenerate client (outputs to src/generated/prisma, not committed)
 ```
 
-No test scripts exist; `pnpm check` and `pnpm eslint` verify types and lint. There is no `.env` example beyond `.env.example` — required vars: `DATABASE_URL`, `NEXTAUTH_SECRET`, `NEXT_PUBLIC_EPAYCO_KEY`, `NEXT_PUBLIC_EPAYCO_PRIVATE_KEY`, `RESEND_API_KEY`, `VERCEL_URL`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`.
+No test scripts exist; `pnpm check` and `pnpm eslint` verify types and lint. There is no `.env` example beyond `.env.example` — required vars: `DATABASE_URL`, `NEXTAUTH_SECRET`, `NEXT_PUBLIC_EPAYCO_KEY`, `NEXT_PUBLIC_EPAYCO_TEST`, `RESEND_API_KEY`, `VERCEL_URL`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`.
 
 ## Architecture
 

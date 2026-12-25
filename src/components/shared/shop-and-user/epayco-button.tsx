@@ -17,6 +17,9 @@ interface Props {
 
 export const EpaycoButton = ({ order, isAdmin = false }: Props) => {
   const { orderStatus } = order
+  const amount = Math.round(order.total)
+  const isTestMode =
+    process.env.NEXT_PUBLIC_EPAYCO_TEST === "false" ? "false" : "true"
 
   const isOrderStatusOk =
     orderStatus !== "pending" && orderStatus !== "cancelled"
@@ -52,20 +55,17 @@ export const EpaycoButton = ({ order, isAdmin = false }: Props) => {
             <Script
               src={"https://checkout.epayco.co/checkout.js"}
               data-epayco-key={process.env.NEXT_PUBLIC_EPAYCO_KEY}
-              data-epayco-private-key={
-                process.env.NEXT_PUBLIC_EPAYCO_PRIVATE_KEY
-              }
               className="epayco-button"
               data-epayco-invoice={order.id}
-              data-epayco-amount="20000"
+              data-epayco-amount={amount}
               data-epayco-tax="0.00"
               data-epayco-tax-ico="0.00"
-              data-epayco-tax-base="20000"
+              data-epayco-tax-base={amount}
               data-epayco-name="Business Concept"
               data-epayco-description="Compra en Business Concept"
               data-epayco-currency="cop"
               data-epayco-country="CO"
-              data-epayco-test="true"
+              data-epayco-test={isTestMode}
               data-epayco-external="false"
               data-epayco-methodconfirmation="get"
               data-epayco-confirmation={
